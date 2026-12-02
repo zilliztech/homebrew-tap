@@ -5,20 +5,20 @@
 class MilvusBackup < Formula
   desc ""
   homepage "https://github.com/zilliztech/milvus-backup"
-  version "0.6.2"
+  version "0.6.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/zilliztech/milvus-backup/releases/download/v0.6.2/milvus-backup_0.6.2_Darwin_x86_64.tar.gz"
-      sha256 "6d04845e2db9fa81d728bd544159dc645887eeee6703a5972131ebb429ea51c2"
+      url "https://github.com/zilliztech/milvus-backup/releases/download/v0.6.3/milvus-backup_0.6.3_Darwin_x86_64.tar.gz"
+      sha256 "67fadf10ccbb3c090d1bd2b854450915cf2c080bbb0b2a408e33774abff84ac6"
 
       define_method(:install) do
         bin.install "milvus-backup"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/zilliztech/milvus-backup/releases/download/v0.6.2/milvus-backup_0.6.2_Darwin_arm64.tar.gz"
-      sha256 "7ff0b460f445aa6e05e573467dc4f82696b8665869d77031f824adb825b37009"
+      url "https://github.com/zilliztech/milvus-backup/releases/download/v0.6.3/milvus-backup_0.6.3_Darwin_arm64.tar.gz"
+      sha256 "85887a14f965712b8a38689762c829657059b2cbb6afa8d53db4cc4655c045d2"
 
       define_method(:install) do
         bin.install "milvus-backup"
@@ -28,15 +28,15 @@ class MilvusBackup < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zilliztech/milvus-backup/releases/download/v0.6.2/milvus-backup_0.6.2_Linux_x86_64.tar.gz"
-      sha256 "b8d46d25020370c34ee7091f9747adf929bfdb19dfeffc0097c96a1f3e76dd1a"
+      url "https://github.com/zilliztech/milvus-backup/releases/download/v0.6.3/milvus-backup_0.6.3_Linux_x86_64.tar.gz"
+      sha256 "606693aca93d9628c78a3629e1c716114a1b255bc5c6d72885691864c0a87539"
       define_method(:install) do
         bin.install "milvus-backup"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zilliztech/milvus-backup/releases/download/v0.6.2/milvus-backup_0.6.2_Linux_arm64.tar.gz"
-      sha256 "d8a071bcaa01d722b0a32958aaa2c588c3ad45cf45531c55546ecf8d3eb32324"
+      url "https://github.com/zilliztech/milvus-backup/releases/download/v0.6.3/milvus-backup_0.6.3_Linux_arm64.tar.gz"
+      sha256 "b028b68d0d8aaa1c9f089ed71ed68f19be9643d98f9c54c8fec14f874d98532f"
       define_method(:install) do
         bin.install "milvus-backup"
       end
